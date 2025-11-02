@@ -1,0 +1,244 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap');
+
+html, body {
+    height: 100%;
+    margin: 0;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f7f7fa;
+    color: #2e2e2e;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+main {
+    flex: 1;
+    padding: 40px;
+}
+
+
+header {
+    background: linear-gradient(90deg, #6c4fe0, #9c7df7);
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo {
+    height: 100px;
+    width: 100px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    margin: 0 10px;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: #e0e0ff;
+}
+
+h2 {
+    color: #5a3dbf;
+    margin-bottom: 25px;
+}
+
+
+.search-form {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+.search-form input {
+    flex: 1;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    transition: border 0.3s ease;
+}
+
+.search-form input:focus {
+    outline: none;
+    border-color: #7a63e0;
+    box-shadow: 0 0 5px rgba(122, 99, 224, 0.4);
+}
+
+.search-form button {
+    padding: 10px 16px;
+    border: none;
+    border-radius: 6px;
+    background-color: #7a63e0;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.search-form button:hover {
+    background-color: #5d46c3;
+    transform: translateY(-2px);
+}
+
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+}
+
+th, td {
+    padding: 12px 15px;
+    text-align: left;
+}
+
+thead {
+    background-color: #7a63e0;
+    color: white;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #f3f2f8;
+}
+
+/* ====== BOTONES ====== */
+.btn-edit, .btn-delete, button {
+    padding: 6px 12px;
+    border: none;
+    border-radius: 6px;
+    text-decoration: none;
+    cursor: pointer;
+    font-weight: bold;
+    transition: transform 0.2s ease, background 0.3s ease;
+}
+
+.btn-edit {
+    background-color: #7a63e0;
+    color: white;
+}
+
+.btn-edit:hover {
+    background-color: #5d46c3;
+    transform: scale(1.05);
+}
+
+.btn-delete {
+    background-color: #ff4b5c;
+    color: white;
+}
+
+.btn-delete:hover {
+    background-color: #e03c4c;
+    transform: scale(1.05);
+}
+
+button {
+    background-color: #7a63e0;
+    color: white;
+}
+
+button:hover {
+    background-color: #5d46c3;
+    transform: translateY(-2px);
+}
+
+/* ====== FORMULARIOS ====== */
+.product-form {
+    display: flex;
+    flex-direction: column;
+    max-width: 400px;
+    margin: 0 auto;
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+}
+
+.product-form input,
+.product-form textarea {
+    margin-bottom: 15px;
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    transition: border 0.3s ease;
+}
+
+.product-form input:focus,
+.product-form textarea:focus {
+    outline: none;
+    border-color: #7a63e0;
+    box-shadow: 0 0 4px rgba(122, 99, 224, 0.4);
+}
+
+
+.product-form button,
+.product-form .btn-cancel {
+    width: 100%;
+    padding: 12px;
+    text-align: center;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    font-size: 15px;
+    cursor: pointer;
+    display: inline-block;
+    box-sizing: border-box;
+    transition: all 0.3s ease;
+}
+
+
+.product-form button {
+    background-color: #7a63e0;
+    color: white;
+    margin-top: 10px;
+}
+
+.product-form button:hover {
+    background-color: #5d46c3;
+    transform: translateY(-2px);
+}
+
+.product-form .btn-cancel {
+    background-color: #9c9c9c;
+    color: white;
+    text-decoration: none;
+    margin-top: 10px;
+    text-align: center;
+}
+
+.product-form .btn-cancel:hover {
+    background-color: #7a7a7a;
+    transform: translateY(-2px);
+}
+
+
+/* ====== FOOTER ====== */
+footer {
+    background-color: #222;
+    color: #ccc;
+    text-align: center;
+    padding: 1rem 0;
+    margin-top: auto;
+    font-size: 0.9rem;
+}

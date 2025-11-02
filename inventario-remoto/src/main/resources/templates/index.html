@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org"
+      th:replace="~{layout :: layout(content = ~{::section})}">
+<section>
+    <h2 th:text="${titulo}"></h2>
+
+    <form th:action="@{/productos/buscar}" method="get" class="search-form">
+        <input type="text" name="keyword" placeholder="Buscar por nombre o categoría">
+        <button type="submit">🔍 Buscar</button>
+    </form>
+
+    <table>
+        <thead>
+        <tr>
+            <th>ID</th>
+            <th>Nombre</th>
+            <th>Categoría</th>
+            <th>Precio</th>
+            <th>Cantidad</th>
+            <th>Acciones</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr th:each="producto : ${productos}">
+            <td th:text="${producto.id}"></td>
+            <td th:text="${producto.nombre}"></td>
+            <td th:text="${producto.categoria}"></td>
+            <td th:text="${#numbers.formatDecimal(producto.precio, 1, 2)}"></td>
+            <td th:text="${producto.cantidad}"></td>
+            <td>
+                <a th:href="@{'/productos/editar/' + ${producto.id}}" class="btn-edit">✏️</a>
+                <a th:href="@{'/productos/eliminar/' + ${producto.id}}" class="btn-delete"
+                   onclick="return confirm('¿Seguro que deseas eliminar este producto?')">🗑️</a>
+            </td>
+        </tr>
+        </tbody>
+    </table>
+</section>
+</html>

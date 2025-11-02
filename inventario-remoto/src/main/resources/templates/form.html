@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org"
+      th:replace="~{layout :: layout(content = ~{::section})}">
+<section>
+    <h2 th:text="${titulo}"></h2>
+
+    <form th:action="@{/productos/guardar}" th:object="${producto}" method="post" class="product-form">
+        <input type="hidden" th:field="*{id}"/>
+
+        <label>Nombre:</label>
+        <input type="text" th:field="*{nombre}" required>
+
+
+        <label>Categoría:</label>
+        <input type="text" th:field="*{categoria}">
+
+        <label>Precio:</label>
+        <input type="number" step="0.01" th:field="*{precio}" required>
+
+        <label>Cantidad:</label>
+        <input type="number" th:field="*{cantidad}" required>
+
+        <label>Descripción:</label>
+        <textarea th:field="*{descripcion}" rows="3"></textarea>
+
+        <button type="submit">Guardar</button>
+        <a href="#" class="btn-cancel" onclick="document.querySelector('.product-form').reset(); return false;">Cancelar</a>
+
+    </form>
+</section>
+</html>
